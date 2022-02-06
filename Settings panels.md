@@ -1,6 +1,7 @@
 When you use one of the select modes, depending on your selection, a settings panel will pop up. This can be used to edit the settings (when exported, the *options* in Therion) of the object.
 
 > ![Screenshot](assets/screen1.png)
+>
 > This image shows a line selected, with its settings panel next to it.
 
 ## Line, point and area settings panel

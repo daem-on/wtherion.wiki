@@ -1,5 +1,3 @@
-# Getting started with wtherion
-
 To use wtherion, just open any modern browser and go to [this link](https://daem-on.github.io/wtherion/). Only desktop platforms are supported.
 
 ## Import a TH2 file
