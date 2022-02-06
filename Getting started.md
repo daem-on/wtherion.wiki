@@ -15,7 +15,7 @@ Raster images are supported in wtherion in *GIF*, *JPEG* and *PNG* formats. You 
 ## Start editing
 Use the tools from the toolbar on the top left corner of the screen to create or make changes to objects in your project.
 
-For more information, look at the [Tools reference](Tools_reference).
+For more information, look at the [Tools reference](<Tools reference>).
 
 If you have multiple scraps in your project, only the currently selected scrap is editable. You can select scraps and hide the ones not in use in the *Scraps panel* which you can open from the *Scrap* menu.
 
