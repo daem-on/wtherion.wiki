@@ -1,5 +1,3 @@
-# Tools reference
-
 > ### 📝 Note:  
 > If you want to edit the options of an existing object of any type, use the select tool to select it and the options panel to modify its options. The Draw, Bézier and Point tools create new objects, they don't modify them.
 
@@ -12,6 +10,9 @@ Point objects cannot be scaled, but they have an orientation control and can be 
 
 ## ![](https://github.com/daem-on/wtherion/raw/master/assets/tools/tool_detailselect.svg)Detail select
 To modify the shape of lines, you need to use the detail select tool. Select any line and its segments will become visible. Select any segment with a left click. If it has handles, the handles will become visible. If it's a corner (the line going through doesn't curve), it doesn't have handles, so no handles are visible.
+
+> ![Image showing handles and a corner](assets/curve-corner.png)  
+> This image shows a curve and a corner, only one has visible handles.
 
 To "smooth" segments (i.e. add handles) select the segment, right click to open the context menu, and use *Segment* > *Toggle handles*. In the *Segment* menu you can also split the path at the selected segment, or remove the segment while keeping the connection between its neighbours. To remove the segment and split the path, select the segment and press <kbd>⌦Del</kbd>. To move only one of the handles, while moving it with the left mouse button, hold down <kbd>⎇Alt</kbd>.
 
