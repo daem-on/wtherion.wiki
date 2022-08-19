@@ -17,3 +17,8 @@ Each scrap has a visibility checkbox, an info icon, and a button to select every
 If you have XVI graphics in your project, they are not visible in the scraps panel by default. You can use *Scrap* > *XVI edit mode* to toggle XVI edit mode on and off. When this mode is on, the scraps panel only shows your XVI graphics. You can select these like scraps, which makes them editable.
 
 You can move XVI graphics around or remove them from the project. When you are done, go back with *Scrap* > *XVI edit mode*.
+
+## History panel <sup>β</sup>
+This panel shows all the actions you've made that have been recorded by wtherion. When you press *undo*, it jumps back one step to the previous entry, and pressing *redo* will jump forward, if there are any entries to go forward to. You can also click any of the entries in the panel to jump straight to that point in the history.
+
+When you make changes (for example on a settings panel) and you don't see these as an entry in the history, you should not press *undo*, because these changes will be lost and *redo* won't recover them. You should only use *undo* when you know what the last entry was, and you want to undo it.
