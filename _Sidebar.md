@@ -1,9 +1,13 @@
 [Main page](Home)
 
-Guides  
+### Guides
 [Getting started](<Getting started>)  
 
-Reference  
+### Reference
 [General](<General usage>)  
 [Tools](<Tools reference>)  
 [Panels](<Settings panels>)  
+[Performance](<Performance>)
+
+### Contributing
+[Translations](<Translations>)

@@ -1,24 +1,47 @@
-## Pan & Zoom
-Use <kbd>^Ctrl</kbd> + scroll to zoom and <kbd>Space</kbd> + drag left mouse button to pan around. If these feel slow or sluggish, your performance may be impacted by too many objects in your project. Consider moving some scraps to a different file.
-
-You can also set the zoom level in the bottom right corner of the screen. 
-
-If your cursor is inside an input (settings panel or scraps panel), press <kbd>Esc</kbd> to blur, otherwise pressing <kbd>Space</kbd> will just input a space.
-
 ## General editing functions
-This app supports undo and redo, copy and paste, with the usual shortcuts.
+This app supports undo and redo, copy and paste, and you can use them with the usual shortcuts. To view and customize shortcuts, open the *Keybind editor* in the *wtherion* menu.
+
+Most editing functionality is provided by tools, which are described in the [Tools reference](<Tools reference>).
+
+## Editor layout
+The editor is comprised of the canvas, which is the main area where you can draw and edit your map, the sidebar on the left side of the screen, and the toolbar between them. The sidebar can be toggled using the button at the bottom of the toolbar.
+
+The sidebar contains the menubar at the top, followed by settings panels, which change based on context, and the *Scraps* panel at the bottom.
+
+The toolbar contains all tools in wtherion, followed by global toggles and tool-specific actions.
+
+## Pan & Zoom
+Use <kbd>^Ctrl</kbd> + scroll to zoom and <kbd>Space</kbd> + drag left mouse button to pan around.
+
+> [!TIP]
+> If these feel slow or sluggish, try following the advice on the [Performance](<Performance>) page.
+
+If the keyboard focus is inside an input (for example in a settings panel), press <kbd>Esc</kbd> to blur, otherwise pressing <kbd>Space</kbd> will just input a space.
+
+Use the *View* menu to reset the view to the default zoom level and position.
 
 ## Scrap management
-The *Scraps panel* can be opened by clicking *Scrap* > *Scraps panel* in the menubar. The panel shows all the scraps in the project, which can be reordered or deleted, with the exception of the *Default scrap*. They can also be renamed.
+The *Scraps* panel is shown in the bottom of the sidebar. This panel shows all the scraps in the project, which can be reordered, deleted and renamed. A project must always have at least one scrap, so you can't delete the last one, and new projects are created with one scrap by default.
 
-Each scrap has a visibility checkbox, an info icon, and a button to select every object in the scrap. When you hover over the info icon, it will show the number of objects on that scrap and how many are selected.
+Each scrap has a visibility checkbox, which can be used to hide it from view. Note that this does not exclude it from exports or saves.
 
 ### XVI editing
-If you have XVI graphics in your project, they are not visible in the scraps panel by default. You can use *Scrap* > *XVI edit mode* to toggle XVI edit mode on and off. When this mode is on, the scraps panel only shows your XVI graphics. You can select these like scraps, which makes them editable.
+When you import XVI graphics into your project, a separate layer will be created for it, which will be shown along with scraps, except their names will be in italics. These layers however will not be included in any exports. If you add any objects to these layers, they will be ignored as well.
 
-You can move XVI graphics around or remove them from the project. When you are done, go back with *Scrap* > *XVI edit mode*.
+You can move, resize and rotate XVI graphics just like any other object, by using the Select tool while the layer is selected.
 
-## History panel <sup>β</sup>
+## History panel
 This panel shows all the actions you've made that have been recorded by wtherion. When you press *undo*, it jumps back one step to the previous entry, and pressing *redo* will jump forward, if there are any entries to go forward to. You can also click any of the entries in the panel to jump straight to that point in the history.
 
-When you make changes (for example on a settings panel) and you don't see these as an entry in the history, you should not press *undo*, because these changes will be lost and *redo* won't recover them. You should only use *undo* when you know what the last entry was, and you want to undo it.
+> [!NOTE]
+> Because of the way undo is implemented, not every action creates a history entry. When you make changes (for example on a settings panel) and you don't see these as an entry in the history, you should not press *undo*, because these changes will be lost and *redo* won't recover them. You should only use *undo* when you know what the last entry was, and you want to undo it.
+
+## Configuration
+You can change the editor's settings by clicking the *wtherion* menu > *Configuration*.
+
+## Locking objects
+You can lock objects to prevent them from being selected or edited. This can be done by selecting the object and using the *Toggle items locked* action in the toolbar. You can also unlock all selected objects with the *Unlock selected* action. This is particularly useful when editing areas with objects inside them, or complex sections of a map.
+
+## Import and export
+> [!IMPORTANT]
+> wtherion has some limitations you should keep in mind when importing and exporting TH2 files. These are described in the [Import export limitations](<Import export limitations>) page.
