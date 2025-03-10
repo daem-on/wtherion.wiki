@@ -32,7 +32,7 @@ If you save the project with *File* > *Save*, you can name the save which will b
 If you would like to transfer your projects, open any save and use *File* > *Other exports* > *Download save* which will give you a JSON file. Import this in wtherion with *File* > *Import* > *JSON*.
 
 ## Export as TH2
-If you are done with the changes you want to make in whterion, or you wish to preview your project, use *File* > *Export* to create a TH2 file.
+If you are done with the changes you want to make in wtherion, or you wish to preview your project, use *File* > *Export* to create a TH2 file.
 
 ### For Chromium browsers
 If you are using a Chromium browser (Google Chrome, Microsoft Edge), exports will automatically use the file system. This means you do not have to set the export location each time you export your project. To set a new location, use *File* > *Export as*.
